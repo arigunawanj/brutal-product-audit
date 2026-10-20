@@ -1,0 +1,1 @@
+For product/MVP/UI/UX audit requests, use the `brutal-product-audit` skill in `.claude/skills/brutal-product-audit/SKILL.md`. Challenge assumptions and prioritize evidence-backed MVP fixes. No invented tests or sources.

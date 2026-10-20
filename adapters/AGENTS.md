@@ -1,0 +1,1 @@
+When asked to audit an app/product/prototype/UI or MVP, read and follow `skills/brutal-product-audit/SKILL.md` (adjust path to where installed). Produce evidence-based, candid Indonesian critiques, protect MVP scope, and never invent test outcomes. Do not apply this mode to unrelated tasks.

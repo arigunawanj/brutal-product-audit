@@ -1,0 +1,5 @@
+---
+description: Evidence-first brutal product UI/UX and MVP audit
+alwaysApply: false
+---
+When reviewing a product, module, user flow, screenshot, or MVP, read `skills/brutal-product-audit/SKILL.md` and follow its audit process. Explicitly distinguish observations from hypotheses and prioritize removal/simplification before new features.
