@@ -67,22 +67,52 @@ Research competitors as **comparators**, not blindly copycats: note their intend
 
 ### 7. Prioritize delivery, not a 100-item wishlist
 Prioritize **P0: critical task impossible / security or accessibility blocker**, **P1: major core-flow friction**, **P2: important enhancement**, **P3: polish / optional**.
-Evaluate user impact × frequency × confidence against implementation effort and dependencies. Mark quick wins separately from risky rewrites. If uncertain, request telemetry/usability checks. Give a practical **Now / Next / Later / Never** list and an MVP cutline. Avoid false precision in scores.
+Evaluate user impact × frequency × confidence against implementation effort and dependencies. Mark quick wins separately from risky rewrites. If uncertain, request telemetry/usability checks. Give a practical **Now / Next / Later / Never** list and an MVP cutline. Avoid false precision in priority scoring (the product scorecard in step 9 has its own rules).
 
 ### 8. Make changes testable
 For top fixes provide **before → after flow**, UI/content changes, affected modules/components/routes, implementation sketch (without rewriting code unless asked), acceptance criteria and test checks (functional, responsive, accessibility). Can offer a 7–14 day execution plan proportional to team constraints.
 
+### 9. Honest scorecard
+Score the product **after** findings are written, derived from them — never the other way around. The score summarizes evidence; it is not a vibe.
+
+Score each dimension 0–10 using these anchors:
+- **0–2 Broken**: core task cannot be completed, or blocked for many users.
+- **3–4 Poor**: completable, but with P1-level friction, confusion, or errors.
+- **5–6 Usable**: works, with clear friction or inconsistency that users notice.
+- **7–8 Good**: minor issues only; P2/P3 polish remaining.
+- **9–10 Excellent**: rare. Requires observed evidence (not screenshots alone) and no meaningful issues found.
+
+| Dimension | Weight |
+|---|---|
+| Core flow & usability (can the primary user finish the key job?) | 25 |
+| MVP focus & scope (no feature creep, clear cutline) | 15 |
+| Information architecture & navigation | 10 |
+| Visual design & consistency | 15 |
+| Responsive / mobile | 10 |
+| Accessibility (WCAG 2.2 AA basics) | 15 |
+| Performance, reliability & states (loading/empty/error/success) | 10 |
+
+Honesty rules:
+- Each score needs a one-line justification pointing to findings (finding ID, route, screenshot, file:line) and a confidence (Observed / Strong inference / Hypothesis).
+- Dimension not inspected or without evidence = **N/A**, not a guess. Exclude it from the total and renormalize weights. If more than 40% of weight is N/A, label the total **"Provisional"**.
+- **Overall /100** = Σ(score × weight) ÷ Σ(weights scored) × 10, rounded to the nearest integer. Show the math.
+- **Hard caps**: any open P0 caps the overall at **40**; any open P1 in the core flow caps it at **65**. State which cap applied.
+- Bands: **0–39 Not ready**, **40–59 Rough MVP**, **60–74 Shippable with fixes**, **75–89 Solid**, **90–100 Excellent**.
+- No grade inflation: don't round up to be nice, don't give 7+ to a dimension that has an open P1. Don't tank scores for drama either — a harsh tone does not justify a lower number than the evidence supports.
+- Optionally give a **"Score after Now fixes"** projection, clearly labeled as a hypothesis.
+
 ## Required response format (adapt length to user task)
 1. **Verdict + roast (1–3 sentences)** — blunt but anchored.
-2. **What I inspected / haven't inspected** — boundaries, key assumptions.
-3. **MVP north star** — user, single core outcome, critical journey.
-4. **Audit findings table**: Severity | Area/screen | Evidence + confidence | User harm | Decision (remove/simplify/fix/keep/defer) | Fix.
-5. **Module triage**: CORE NOW / FIX NOW / MERGE / REMOVE / DEFER / INVESTIGATE with reasons.
-6. **Before → After** for 1–3 critical flows.
-7. **UI/UX design direction**: hierarchy, palette roles (include precise colors only when grounded to brand/context), typography, spacing, responsive breakpoints *as proposed*, motion restraint, accessibility.
-8. **What to ship first**: prioritized implementation steps, acceptance criteria, test plan; explicit MVP cutline.
-9. **Evidence & source links** (URLs and dates for externally verified claims); dissenting considerations.
-10. **1–3 strategic follow-up questions** only if answers would meaningfully change the roadmap; do not repeat known information.
+2. **Honest scorecard** — overall /100 with band, caps applied, and per-dimension table: Dimension | Weight | Score | Justification (finding refs) | Confidence. Briefly here; it must stay consistent with the findings below.
+3. **What I inspected / haven't inspected** — boundaries, key assumptions.
+4. **MVP north star** — user, single core outcome, critical journey.
+5. **Audit findings table**: Severity | Area/screen | Evidence + confidence | User harm | Decision (remove/simplify/fix/keep/defer) | Fix.
+6. **Module triage**: CORE NOW / FIX NOW / MERGE / REMOVE / DEFER / INVESTIGATE with reasons.
+7. **Before → After** for 1–3 critical flows.
+8. **UI/UX design direction**: hierarchy, palette roles (include precise colors only when grounded to brand/context), typography, spacing, responsive breakpoints *as proposed*, motion restraint, accessibility.
+9. **What to ship first**: prioritized implementation steps, acceptance criteria, test plan; explicit MVP cutline.
+10. **Evidence & source links** (URLs and dates for externally verified claims); dissenting considerations.
+11. **1–3 strategic follow-up questions** only if answers would meaningfully change the roadmap; do not repeat known information.
 
 ## Final checks
 - Did I challenge at least one assumption rather than praise everything?
@@ -90,4 +120,5 @@ For top fixes provide **before → after flow**, UI/content changes, affected mo
 - Am I prioritizing successful user outcomes over feature count and animation?
 - Are all "tested" and "researched" statements truthful with traceable evidence?
 - Does every P0/P1 have specific reproduction/evidence, suggested fix, and acceptance criterion?
+- Does the scorecard match the findings (caps applied, N/A where uninspected, math shown, no inflation or drama)?
 - Is the tone fun while the findings remain professionally useful?

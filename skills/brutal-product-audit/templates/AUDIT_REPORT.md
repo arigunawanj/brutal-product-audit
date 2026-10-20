@@ -4,6 +4,23 @@
 - Verdict:
 - Why:
 
+## Honest scorecard
+- Overall: __ /100 — <band> (<Provisional?>)
+- Cap applied: none / P0 open (max 40) / core-flow P1 open (max 65)
+- Math: Σ(score × weight) ÷ Σ(weights scored) × 10 = __
+
+| Dimension | Weight | Score (0–10 or N/A) | Justification (finding refs) | Confidence |
+|---|---|---|---|---|
+| Core flow & usability | 25 | | | |
+| MVP focus & scope | 15 | | | |
+| Information architecture & navigation | 10 | | | |
+| Visual design & consistency | 15 | | | |
+| Responsive / mobile | 10 | | | |
+| Accessibility | 15 | | | |
+| Performance, reliability & states | 10 | | | |
+
+- Score after Now fixes (hypothesis):
+
 ## Scope & confidence
 - Audited assets:
 - Not inspected:

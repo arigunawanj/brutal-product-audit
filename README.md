@@ -53,6 +53,8 @@ Invoke by name (`/brutal-product-audit` where slash-skills are supported) or jus
 
 > Audit aplikasi ini dengan skill brutal-product-audit. Targetnya MVP untuk tim internal. Telusuri modul dan alur user yang ada, bantah keputusan lemah dengan bukti, tentukan apa yang dipangkas, perbaiki arah visual & mobile, lalu beri backlog P0–P3 dengan acceptance criteria. Jangan mengarang hasil testing.
 
+Every audit includes an **honest scorecard**: 7 weighted dimensions (0–10) rolled into an overall /100, with uninspected areas marked N/A, hard caps when P0/P1 issues are open, and the math shown — no grade inflation.
+
 A report skeleton lives at [`skills/brutal-product-audit/templates/AUDIT_REPORT.md`](skills/brutal-product-audit/templates/AUDIT_REPORT.md).
 
 ## Notes
