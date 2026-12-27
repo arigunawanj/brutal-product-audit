@@ -1,69 +1,66 @@
-# Product Audit — <Product Name>
+# Brutal Product Audit 2.0 — <Product>
 
-## Verdict + roast
-- Verdict:
-- Why:
+## Executive decision
+- Stage / mode / requested decision:
+- Verdict: VALIDATE / SIMPLIFY / IMPROVE / HOLD / SHIP (scope) / PIVOT / KILL-DEFER
+- Why + blunt evidence-based roast:
+- Scope, constraints, assumptions, eligibility and remaining unknown:
 
-## Honest scorecard
-- Overall: __ /100 — <band> (<Provisional?>)
-- Cap applied: none / P0 open (max 40) / core-flow P1 open (max 65)
-- Math: Σ(score × weight) ÷ Σ(weights scored) × 10 = __
+## Evidence register
+| ID | Type (VERIFIED/OBSERVED/INFERRED/UNKNOWN/external) | Artifact/route/file/metric or URL/date | Scope/limitations |
+|---|---|---|---|
 
-| Dimension | Weight | Score (0–10 or N/A) | Justification (finding refs) | Confidence |
+## Product scorecard
+- Raw score /100, cap (if confirmed), final band and provisional status:
+- Coverage (weight scored /100):
+- Math: Σ(rating × weight) ÷ Σ(weights scored) ×10; no overall if coverage <50%.
+| Dimension | Weight | Rating 0–10/N/A/U | Evidence and finding IDs |
+|---|---:|---|---|
+| Strategy/problem/market | 15 | | |
+| Essential features/business logic/workflows | 20 | | |
+| Flow/usability/accessibility | 15 | | |
+| Architecture/maintainability | 10 | | |
+| MVP focus | 10 | | |
+| Security/privacy/data integrity | 10 | | |
+| Business value/growth/sustainability | 10 | | |
+| Reliability/QA/release | 10 | | |
+Score does not substitute for release gate.
+
+## Thesis and validation
+- Buyer/user/job/problem/alternative/outcome:
+- Evidence for value / key risk / differentiator:
+- Assumption, experiment, success/failure decision:
+
+## Capability matrix and critical invariants
+| Role/job/module | Actual status | Evidence (UI/API/data) | Business rule / edge case | Decision |
 |---|---|---|---|---|
-| Core flow & usability | 25 | | | |
-| MVP focus & scope | 15 | | | |
-| Information architecture & navigation | 10 | | | |
-| Visual design & consistency | 15 | | | |
-| Responsive / mobile | 10 | | | |
-| Accessibility | 15 | | | |
-| Performance, reliability & states | 10 | | | |
-
-- Score after Now fixes (hypothesis):
-
-## Scope & confidence
-- Audited assets:
-- Not inspected:
-- Assumptions:
-
-## MVP north star
-- Primary user:
-- Core job:
-- One end-to-end success:
-
-## Critical flow: Before → After
-1. Before:
-2. Friction:
-3. After:
-4. Acceptance criteria:
+Critical flow before → after:
+- Actual task result, step/click/input counts or N/A:
+- Friction/state failure and role:
+- Proposed path, trade-offs, recovery:
+- Acceptance criteria and test scenario:
 
 ## Findings
-| Priority | Module/screen | Evidence | Observed / inferred / hypothesis | User impact | Decision | Fix | Acceptance criteria |
+| ID/severity | Area/role | Evidence/confidence | Harm/root cause | Counterargument | Fix/decision | Effort/dependencies | Acceptance criterion & verification |
 |---|---|---|---|---|---|---|---|
 
-## Feature cutline
-- CORE NOW:
-- FIX NOW:
-- SIMPLIFY/MERGE:
-- REMOVE:
-- DEFER:
-- INVESTIGATE:
+## Business, growth, technical, data and AI
+Include only relevant modules; metrics with denominator/date, assumptions, cost basis, privacy/permission, recovery and risk. Do not fabricate.
 
-## UX/UI direction
-- Information hierarchy:
-- Color and contrast:
-- Typography and spacing:
-- Motion and reduced-motion:
-- Responsive:
-- Accessibility:
+## MVP cutline & priority roadmap
+| Now/Next/Later/Never | Scope decision | Why/impact | Dependency/owner role | Acceptance criteria |
+|---|---|---|---|---|
+- Core outcome and not-in-MVP:
+- Validation and measurable outcome:
 
-## Delivery
-- Now:
-- Next:
-- Later:
-- Not in MVP:
+## Release gate (if relevant)
+| Gate | Mandatory for stage? | PASS / FAIL / UNKNOWN / N/A | Evidence / blocker / owner |
+|---|---|---|---|
+- Pilot constraints or production readiness:
+- Rollback/recovery and residual risk:
 
-## Sources, gaps, and questions
-- Links / evidence:
-- What wasn't validated:
-- Follow-up question(s):
+## Sources and next step
+- Verified current sources & dates:
+- Tests not performed / unknowns:
+- Evidence that would change verdict:
+- One concrete next step:
